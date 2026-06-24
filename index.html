@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="id" class="h-full overflow-hidden select-none">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Lobby - Balai Labkesmas Makassar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              kemenkesNavy: "#0B2D5C",
+              kemenkesBlue: "#1E88E5",
+              kemenkesTosca: "#00A99D",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="h-full bg-gradient-to-br from-[#007086] via-[#09323c] to-[#42B029] text-white font-sans overflow-hidden opacity-0 animate-fade-in"
+  >
+    <div class="h-full flex flex-col justify-between p-4 space-y-4">
+      <header
+        class="flex justify-between items-center bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-4 shadow-lg"
+      >
+        <div class="flex items-center space-x-4">
+          <div
+            class="w-16 h-16 bg-white rounded-xl p-2 flex items-center justify-center shadow-inner"
+          >
+            <img src="assets/logo.png" alt="" />
+          </div>
+          <div>
+            <h1
+              class="text-2xl font-black tracking-wide text-white drop-shadow-md"
+            >
+              BALAI LABORATORIUM KESEHATAN MASYARAKAT MAKASSAR
+            </h1>
+            <p class="text-sm text-emerald-300 font-medium">
+              Direktorat Jenderal Kesehatan Primer dan Komunitas
+            </p>
+            <p class="text-xs text-slate-300">
+              Kementerian Kesehatan Republik Indonesia
+            </p>
+          </div>
+        </div>
+        <div
+          class="text-right bg-black/20 px-6 py-2 rounded-xl border border-white/10"
+        >
+          <div
+            id="digital-clock"
+            class="text-3xl font-mono font-bold text-cyan-400 tracking-wider"
+          >
+            00:00:00
+          </div>
+          <div
+            id="digital-date"
+            class="text-xs text-slate-300 font-medium mt-1"
+          >
+            Kamis, 1 Januari 2026
+          </div>
+        </div>
+      </header>
+
+      <main
+        class="flex-1 grid grid-cols-12 gap-4 overflow-hidden h-[calc(100vh-170px)]"
+      >
+        <section
+          class="col-span-9 relative rounded-2xl overflow-hidden bg-black/40 border border-white/10 shadow-2xl group"
+        >
+          <div id="slider-container" class="w-full h-full relative"></div>
+          <div
+            class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/90 via-black/50 to-transparent p-8 pt-20 pointer-events-none"
+          >
+            <h2
+              id="slide-title"
+              class="text-2xl font-bold text-cyan-300 transition-all duration-500 transform translate-y-0"
+            >
+              Memuat Data...
+            </h2>
+            <p
+              id="slide-desc"
+              class="text-base text-slate-200 mt-2 max-w-4xl transition-all duration-500 delay-100 transform translate-y-0"
+            >
+              Silakan tunggu sebentar.
+            </p>
+          </div>
+        </section>
+
+        <section
+          class="col-span-3 flex flex-col space-y-4 overflow-hidden h-full"
+        >
+          <div
+            class="flex-1 bg-white/10 backdrop-blur-lg border border-white/15 rounded-2xl p-4 shadow-xl flex flex-col transition duration-300 hover:border-kemenkesTosca/50"
+          >
+            <h3
+              class="text-sm font-bold tracking-wider text-cyan-400 uppercase border-b border-white/10 pb-2 mb-3 flex items-center"
+            >
+              <i class="fa-solid fa-hand-holding-medical mr-2"></i> Layanan Kami
+            </h3>
+            <div
+              class="flex-1 overflow-y-auto space-y-2 pr-1 custom-scrollbar text-xs"
+            >
+              <div
+                class="flex items-center space-x-3 bg-white/5 p-2 rounded-xl hover:bg-white/10 transition"
+              >
+                <i
+                  class="fa-solid fa-droplet text-blue-400 w-5 text-center"
+                ></i>
+                <span>Pengujian Sampel Air</span>
+              </div>
+              <div
+                class="flex items-center space-x-3 bg-white/5 p-2 rounded-xl hover:bg-white/10 transition"
+              >
+                <i class="fa-solid fa-wind text-sky-300 w-5 text-center"></i>
+                <span>Pengujian Sampel Udara</span>
+              </div>
+              <div
+                class="flex items-center space-x-3 bg-white/5 p-2 rounded-xl hover:bg-white/10 transition"
+              >
+                <i
+                  class="fa-solid fa-utensils text-amber-400 w-5 text-center"
+                ></i>
+                <span>Pengujian Sampel Makanan (MBG)</span>
+              </div>
+              <div
+                class="flex items-center space-x-3 bg-white/5 p-2 rounded-xl hover:bg-white/10 transition"
+              >
+                <i class="fa-solid fa-bug text-emerald-400 w-5 text-center"></i>
+                <span>Sampel Vektor & Binatang Pembawa Penyakit</span>
+              </div>
+              <div
+                class="flex items-center space-x-3 bg-white/5 p-2 rounded-xl hover:bg-white/10 transition"
+              >
+                <i
+                  class="fa-solid fa-microscope text-purple-400 w-5 text-center"
+                ></i>
+                <span>Pemeriksaan Spesimen Klinik</span>
+              </div>
+              <div
+                class="flex items-center space-x-3 bg-white/5 p-2 rounded-xl hover:bg-white/10 transition"
+              >
+                <i
+                  class="fa-solid fa-screwdriver-wrench text-rose-400 w-5 text-center"
+                ></i>
+                <span>Kalibrasi Alat SANKIT</span>
+              </div>
+              <div
+                class="flex items-center space-x-3 bg-white/5 p-2 rounded-xl hover:bg-white/10 transition"
+              >
+                <i
+                  class="fa-solid fa-graduation-cap text-indigo-400 w-5 text-center"
+                ></i>
+                <span>Pelayanan PKL dan Magang</span>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white/10 backdrop-blur-lg border border-white/15 rounded-2xl p-4 shadow-xl transition duration-300 hover:border-kemenkesBlue/50"
+          >
+            <h3
+              class="text-sm font-bold tracking-wider text-cyan-400 uppercase border-b border-white/10 pb-2 mb-3 flex items-center"
+            >
+              <i class="fa-solid fa-user-check mr-2"></i> Kehadiran Pegawai Hari
+              Ini
+            </h3>
+            <div class="grid grid-cols-2 gap-2">
+              <div
+                class="bg-emerald-500/20 border border-emerald-500/30 p-2 rounded-xl text-center"
+              >
+                <i class="fa-solid fa-sign-in-alt text-emerald-400 mb-1"></i>
+                <div class="text-xs text-slate-300">Hadir</div>
+                <div id="count-hadir" class="text-xl font-bold text-white">
+                  0
+                </div>
+              </div>
+              <div
+                class="bg-blue-500/20 border border-blue-500/30 p-2 rounded-xl text-center"
+              >
+                <i class="fa-solid fa-sign-out-alt text-blue-400 mb-1"></i>
+                <div class="text-xs text-slate-300">Pulang</div>
+                <div id="count-pulang" class="text-xl font-bold text-white">
+                  0
+                </div>
+              </div>
+              <div
+                class="bg-amber-500/20 border border-amber-500/30 p-2 rounded-xl text-center"
+              >
+                <i
+                  class="fa-solid fa-envelope-open-text text-amber-400 mb-1"
+                ></i>
+                <div class="text-xs text-slate-300">Izin</div>
+                <div id="count-izin" class="text-xl font-bold text-white">
+                  0
+                </div>
+              </div>
+              <div
+                class="bg-rose-500/20 border border-rose-500/30 p-2 rounded-xl text-center"
+              >
+                <i class="fa-solid fa-user-xmark text-rose-400 mb-1"></i>
+                <div class="text-xs text-slate-300">Alpa</div>
+                <div id="count-alpa" class="text-xl font-bold text-white">
+                  0
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="flex-1 bg-white/10 backdrop-blur-lg border border-white/15 rounded-2xl p-4 shadow-xl flex flex-col overflow-hidden transition duration-300 hover:border-purple-500/40"
+          >
+            <h3
+              class="text-sm font-bold tracking-wider text-cyan-400 uppercase border-b border-white/10 pb-2 mb-2 flex items-center"
+            >
+              <i class="fa-solid fa-users-viewfinder mr-2"></i> Log Presensi
+              Pegawai
+            </h3>
+            <div
+              class="flex-1 overflow-hidden relative w-full"
+              id="table-scroll-container"
+            >
+              <table class="w-full text-left text-xs">
+                <thead>
+                  <tr class="text-slate-400 border-b border-white/5">
+                    <th class="py-1.5 w-1/12">No</th>
+                    <th class="py-1.5 w-5/12">Nama</th>
+                    <th class="py-1.5 w-3/12 text-center">Masuk</th>
+                    <th class="py-1.5 w-3/12 text-center">Status</th>
+                  </tr>
+                </thead>
+                <tbody
+                  id="attendance-table-body"
+                  class="absolute w-full transition-all duration-1000 ease-linear"
+                ></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer
+        class="bg-gradient-to-r from-kemenkesNavy via-black/60 to-kemenkesNavy border border-white/10 h-10 rounded-xl overflow-hidden flex items-center shadow-lg"
+      >
+        <div
+          class="bg-kemenkesTosca text-white font-bold px-4 h-full flex items-center shadow-md text-xs tracking-wider uppercase z-10 whitespace-nowrap"
+        >
+          <i class="fa-solid fa-bullhorn mr-2 animate-pulse"></i> Info Utama
+        </div>
+        <div class="flex-1 overflow-hidden relative h-full flex items-center">
+          <div
+            class="absolute whitespace-nowrap animate-ticker text-sm text-slate-100 font-medium pl-4"
+          >
+            Selamat Datang di Balai Laboratorium Kesehatan Masyarakat Makassar.
+            Pelayanan dilakukan secara profesional, akurat, dan terpercaya.
+            Untuk informasi layanan silakan menghubungi petugas front office.
+            Jam Operasional 08.00 s/d 16.00 Wita.
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
